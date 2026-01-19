@@ -1,3 +1,175 @@
+### [**Gujarat Public Service Commission v. Gnaneshwary Dushyantkumar Shah ., 2026 INSC 70 \- AICTE Regulations \- Recruitment Of Professors**](https://www.caseciter.com/content/files/2026/01/Gujarat-Public-Service-Commission-v.-Gnaneshwary-Dushyantkumar-Shah--.--2026-INSC-70---AICTE-Regulations---Recruitment-Of-Professors.pdf)
+
+### **All India Council for Technical Education (Career Advancement Scheme for the Teachers and Other Academic Staff in Technical Institutions) (Degree) Regulations, 2012 \-** Whether AICTE Regulations apply to the process of direct recruitment under the State Rules, conducted by the Commission, for filling up the post of Professors in Government Engineering Colleges in the State of Gujarat?- The person to whom the Regulations apply must already be an incumbent or a newly appointed Assistant Professor/Associate Professor or Professor. The Regulations are not Recruitment Rules but are Promotion and Progression Rules \- To apply AICTE Regulations to a candidate participating in recruitment for the post of Professors in the Engineering Colleges in the State conducted by the Commission under State Rules framed by the State, would be to stretch the AICTE Regulations beyond its text, context, and purpose. The law does not permit a regulation crafted as a ladder to be used as a gate. Thus, the AICTE Regulations do not apply to the process of direct recruitment under the State Rules. (Para 13-15)
+
+### 
+
+### **Public Employment \- Selection \-** A candidate having participated in the process of selection, without protest, cannot challenge the Rules of the game after being declared unsuccessful. (Para 18\)
+
+### [**Tarun Gagat v. Rakesh Kumar \- Compassionate Appointment \- Delay \- Cause of Action**](https://www.caseciter.com/content/files/2026/01/Tarun-Gagat-v.-Rakesh-Kumar---Compassionate-Appointment---Delay---Cause-of-Action-.pdf)
+
+### **Compassionate Appointment-** A candidate who seeks appointment on compassionate ground, do not have a right to claim a particular appointment. (Para 3\) \- Delay Mere filing of an appeal, submitting of memorials or representation, would not revive the dead cause of action or keep the alleged cause of action alive and kicking. (Para 11\)
+
+### [**Roshan Lal v. State of Himachal Pradesh \- Second SLP After Dismissal Of Review**](https://www.caseciter.com/content/files/2026/01/Roshan-Lal-v.-State-of-Himachal-Pradesh---Second-SLP-After-Dismissal-Of-Review-.pdf)
+
+### **Constitution of India \- Article 136 \- Special Leave Petition \-** SLP withdrawn without reserving right to challenge the same after dismissal of the review petition by High Court \-Another SLP challenging dismissal of review petition not maintainable.
+
+### [**Viva Highways Ltd v. Madhya Pradesh Road Development Corporation Ltd \- S.29A Arbitration Act**](https://www.caseciter.com/content/files/2026/01/Viva-Highways-Ltd-v.-Madhya-Pradesh-Road-Development-Corporation-Ltd---S.29A-Arbitration-Act.pdf)
+
+### **Arbitration and Conciliation Act 1996 \- Section 29A \-** Clarified [Mohan Lal Fatehpuria v.Bharat Textiles 2025 INSC 1409](https://www.caseciter.com/content/files/2025/12/Mohan-Lal-Fatehpuria-v.--Bharat-Textiles--2025-INSC-1409---S.29A-Arbitration-Act.pdf): The intention of the Court was not to rewrite the provisions of Sections 29A(4), 29A(5) and 29A(6) of the Act and compel substitution of the arbitrator in every case of extension of the arbitrator’s mandate.
+
+### [**Riar Builders Pvt Ltd v. Union of India \-National Highways Act \- Compensation Of Land Owners**](https://www.caseciter.com/content/files/2026/01/Riar-Builders-Pvt-Ltd--v.-Union-of-India--National-Highways-Act---Compensation-Of-Land-Owners.pdf)
+
+### **National Highways Act, 1956 \-** The remedy provided to an expropriated land owner/interested party, if such person is aggrieved by the rate of compensation determined by the competent Authority, is to invoke arbitration under Section 3G(5) read with provisions of the Arbitration and Conciliation Act \- Land owners, whose land is acquired under the 1956 Act, vis-à-vis the land owners whose lands are acquired now under the New Act, have been treated as separate classes, apparently without any intelligible differentia- While there seems to be a lot of legislative wisdom discernible from the mechanism encapsulated under the 1956 Act, to the effect that the acquisition under this Act must take place in a time-bound and expeditious manner so that the development of National Highways is not hampered or delayed. Though such a legislative policy is laudable, prima facie, it seems that this object can be kept intact while ensuring the land owners that they will be entitled to assessment of compensation for the acquired land in the same manner as is determined for the land owners whose lands are acquired under the Old Act or under the New Act, even when such acquisition is also for infrastructural development \- **Suggestion**: Union of India should revisit the legislative scheme and consider the desirability of bringing parity in the matter of providing a mechanism for the determination of the market value of acquired land with reference to Article 300-A of the Constitution of India. (Para 5-11)
+
+### [**Municipal Council, Nandyal v. K. Jayaram \- Public Employment \- Regular and Contractual \- Distinction**](https://www.caseciter.com/content/files/2026/01/Municipal-Council--Nandyal-v.-K.-Jayaram---Public-Employment---Regular-and-Contractual---Distinction.pdf)
+
+### **Public Employment \- Regular and Contractual \- Distinction \-** Employment under a State entity is a public asset and every citizen of the country has a right to apply for it. In a regular employment, directly made by the said State entity, there are safeguards to ensure that the system of employment/engagement is transparent and fulfills a minimum criteria and is open to all eligible persons and a mode/procedure is adopted for ultimately choosing the right person. When employees/workmen are taken through a contractor, it is the absolute discretion of the contractor as to whom and through which mode he would choose such persons to be sent to the principal- If the persons who are employed through a contractor, and have come to work, are given equal benefit and status as a regular employee, it would amount to giving premium and sanction to a process which is totally arbitrary as there is no mode prescribed in any contract as to how the contractor would employ or choose the persons who are to be sent, except for the basic qualification, i.e., knowledge in the field for which they are required. (Para 9\)
+
+### 
+
+### **Quotes \-** Sometimes justice is required to be tempered with mercy as human factors cannot be totally lost sight of. (Para 11\)
+
+### [**Meenakshi v. State of Haryana \-CrPC- Presence Of Accused For Hearing- Suspension Of Sentence**](https://www.caseciter.com/content/files/2026/01/Meenakshi-v.-State-of-Haryana---CrPC--Presence-Of-Accused-For-Hearing--Suspension-Of-Sentence.pdf)
+
+### **Code of Criminal Procedure 1973 \- Section 374, 397, 389 \-** directing the accused to be present before the Appellate Court or the Revisional Court would not be warranted particularly after an order for suspension of sentence has been passed and bail has been granted- to call upon the accused to be present on every date of hearing before the Revisional Court or the Appellate Court would be burdensome to such accused and same is not warranted at all and it would serve no purpose. In the event of appeal or revision being dismissed the consequences would automatically follow and the jurisdictional magistrate would be fully empowered to secure the presence of such accused in accordance with the provisions of the Act. (Para 6-7)
+
+### [**Keshaw Mahto v. State of Bihar \- SC-ST Act \- Element Of Humiliation**](https://www.caseciter.com/content/files/2026/01/Keshaw-Mahto-v.-State-of-Bihar----SC-ST-Act---Element-Of-Humiliation-.pdf)
+
+### **Scheduled Caste and Scheduled Tribe (Prevention of Atrocities) Act, 1989: Sections 3(1)(r), 3(1)(s) \-** Even mere knowledge of the fact that the complainant is a member of a Scheduled Caste or a Scheduled Tribe is not sufficient to attract Section 3(1)(r) \- Merely abusing a member of a Scheduled Caste or a Scheduled Tribe would not be enough- Saying caste name would also not constitute an offence-To constitute an offence under Section 3(1)(s) it would be necessary that the accused abuses a member of a Scheduled Caste or a Scheduled Tribe “by the caste name” in any place within public view. Thus, the allegations must reveal that abuses were laced with caste name, or the caste name had been hurled as an abuse- The element of humiliation is present in Section 3(1)(s) as well. It has to be gathered from the intentional insult towards the caste, and the content. The content under Section 3(1)(s) are the abuses hurled at a person belonging to a Scheduled Caste or a Scheduled Tribe. However, the intent with which the abuses were hurled must be found to be denigrating towards the caste, resulting into a feeling of caste-based humiliation. (Para 12-18)
+
+### [**Alagu v. State of Tamil Nadu \-Preventive Detention \- Grounds**](https://www.caseciter.com/content/files/2026/01/Alagu-v.-State-of-Tamil-Nadu--Preventive-Detention---Grounds-.pdf)
+
+### **Preventive Detention \- Tamil Nadu Prevention of Dangerous Activities of Bootleggers, Drug Offenders, Goondas, Immoral Traffic Offenders and Slum Grabbers Act, 1982 \-** Grant of bail to some other person in some other case cannot be a ground to believe that the detenue, who is involved in some other case, is likely to be released on bail. \[**Context**: While ordering release of a detenue, SC observed: the bail prayer of the detenue had already been rejected by the Court of Session and there was no fresh bail application filed by the detenue. Further, there is nothing on record to indicate that co-accused of the case in which the appellant was under judicial custody was admitted to bail on the date the detention order was passed. Detaining authority though, in the Grounds of detention referred to some other person being admitted to bail in some other case, did not disclose the facts of that case to demonstrate that it was so similar that a reasonable satisfaction could be drawn that detenue is likely to benefit from it and be released on bail.
+
+### [**Gujarat Public Service Commission v. Gnaneshwary Dushyantkumar Shah ., 2026 INSC 70 \- AICTE Regulations \- Recruitment Of Professors**](https://www.caseciter.com/content/files/2026/01/Gujarat-Public-Service-Commission-v.-Gnaneshwary-Dushyantkumar-Shah--.--2026-INSC-70---AICTE-Regulations---Recruitment-Of-Professors.pdf)
+
+**All India Council for Technical Education (Career Advancement Scheme for the Teachers and Other Academic Staff in Technical Institutions) (Degree) Regulations, 2012 \-** Whether AICTE Regulations apply to the process of direct recruitment under the State Rules, conducted by the Commission, for filling up the post of Professors in Government Engineering Colleges in the State of Gujarat?- The person to whom the Regulations apply must already be an incumbent or a newly appointed Assistant Professor/Associate Professor or Professor. The Regulations are not Recruitment Rules but are Promotion and Progression Rules \- To apply AICTE Regulations to a candidate participating in recruitment for the post of Professors in the Engineering Colleges in the State conducted by the Commission under State Rules framed by the State, would be to stretch the AICTE Regulations beyond its text, context, and purpose. The law does not permit a regulation crafted as a ladder to be used as a gate. Thus, the AICTE Regulations do not apply to the process of direct recruitment under the State Rules. (Para 13-15)
+
+**Public Employment \- Selection \-** A candidate having participated in the process of selection, without protest, cannot challenge the Rules of the game after being declared unsuccessful. (Para 18\)
+
+### [**Airport Authority of India v. Sham Krishna B 2026 INSC 69 \- Public Employment \- Reservation**](https://www.caseciter.com/content/files/2026/01/Airport-Authority-of-India--v.-Sham-Krishna-B--2026-INSC-69---Public-Employment---Reservation.pdf)
+
+**Public Employment \- Reservation \-**Migration of reserved category candidates who has not availed any concession or relaxation \- candidate belonging to reserve category who has scored higher marks than the cut off marks for the General Category candidates has to be treated as having qualified against an open unreserved vacant post. (Para 32\) 
+
+---
+
+### [**Md. Firoz Mansuri v. State of Bihar 2026 INSC 68 \- Bihar Pharmacist Cadre Rules \- Constitutional Validity**](https://www.caseciter.com/content/files/2026/01/68.pdf)
+
+**Bihar Pharmacist Cadre Rules, 2014 (as amended in 2024\) \-** Constitutional Validity Upheld \- The prescription of eligibility criteria of 10+2 with Diploma in Pharmacy by the State cannot be said to be arbitrary or irrational- the decision of the State in making possession of a Diploma an essential qualification for appointment cannot be said to be arbitrary. The State has merely identified a narrower catchment of candidates it considers most suitable for a particular purpose, from within the larger pool registered pharmacists. (Para 62\) There is no absolute exclusion of graduate or postgraduate degree holders. They remain eligible, provided they possess the essential qualification of Diploma in Pharmacy.(Para 64\)
+
+**Pharmacy Act, 1948 \-** The Act creates a pool of persons eligible to practise as pharmacists, it does not mandate that every registered pharmacist must be considered for appointment to public posts. Its scope does not extend to conferring a right to public employment merely by virtue of registration \- The Act only creates a pool of eligible persons who may be appointed as pharmacists. (Para 47-49)
+
+**Constitution of India \- Article 226 \-** The power of judicial review in matters of recruitment is limited to examining legislative competence, arbitrariness or violation of fundamental rights, if any. Courts cannot rewrite service rules, determine equivalence of qualifications, or substitute their own assessment for that of the employer. The scope of judicial review in matters of public employment does not extend to questioning the State’s wisdom or policy in prescribing the minimum eligibility requirements for a public post. Qualifications are prescribed keeping in view the needs and interests of an institution, an industry or an establishment, as the case may be. Similarly, equivalence of a qualification is not a matter which can be determined in exercise of the power of judicial review. Whether a particular qualification should or should not be regarded as equivalent is a matter for the State, as the recruiting authority, to determine. The assessment of the expediency, advisability or utility of such prescription of qualifications do not warrant intervention of the Courts unless the same are shown to be perverse. However, at the same time, the employer cannot act arbitrarily in prescribing qualifications for posts. (Para 59\)
+
+**Constitution of India \- Article 309** \- The power to frame rules under Article 309 of the Constitution of India empowers the State to determine the most suitable qualifications for public posts based on its independent assessment. (Para 50\)
+
+**Education** \- A qualification in one stream does not presuppose a qualification in another. (Para 62\)
+
+---
+
+### [**Tulasareddi @ Mudakappa v. State of Karnataka 2026 INSC 67 \- CrPC \- Appeal Against Acquittal**](https://www.caseciter.com/content/files/2026/01/Tulasareddi-@-Mudakappa-v.-State-of-Karnataka-2026-INSC-67---CrPC---Appeal-Against-Acquittal-.pdf)
+
+**Code of Criminal Procedure 1973 \- Section 378 \- Appeal against Acquittal \-** If two reasonable conclusions are possible on the basis of the evidence on record, the Appellate Court should not disturb the findings of acquittal recorded by the Trial Court. Further, if the view taken is a possible view, the Appellate Court cannot overturn the order of acquittal on the ground that another view was also possible.- Principles Summarized: (a) whether the judgment of acquittal suffers from patent perversity; (b) whether the judgment is based on misreading/omission to consider the material evidence on record; (c) an order of acquittal is to be interfered with only when there are “compelling and substantial reasons” for doing so. If the order is “clearly unreasonable”, it is a compelling reason for interference.’ (d) the appellate court, while deciding an appeal against acquittal, after reappreciating the evidence, is required to consider whether the view taken by the trial court is a possible view which could have been taken on the basis of the evidence on record; (e) if the view taken is a possible view, the appellate court cannot overturn the order of acquittal on the ground that another view was also possible; and (f) the appellate court can interfere with the order of acquittal only if it comes to a finding that the only conclusion which can be recorded on the basis of the evidence on record was that the guilt of the accused was proved beyond a reasonable doubt and no other conclusion was possible. (Para 29\)
+
+---
+
+### [**HT Media Limited v. Principal Commissioner Delhi South Goods and Service Tax; 2026 INSC 66 \- Taxation \-Event Management Contracts**](https://www.caseciter.com/content/files/2026/01/66.pdf)
+
+**Interpretation of Statutes \- Taxing Statute \-** The principle of strict interpretation of a taxing statute, particularly in the context of charging provisions \- In construing fiscal statutes and in determining the liability of a subject to tax one must have regard to the strict letter of law. If the revenue satisfies the court that the case falls strictly within the provisions of the law, the subject can be taxed. If, on the other hand, the case is not covered within the four corners of the provisions of the taxing statute, no tax can be imposed by inference or by analogy or by trying to probe into the intentions of the legislature and by considering what was the substance of the matter.
+
+**Finance Act, 1994 \- Event Management Contracts** \- The expressions ‘event management’ and ‘event managers’ is commonly understood in the sense of appointing someone to manage or organize the event. Individual contract for booking of persons required for participation in the event are not commonly understood as “event management” contracts. (Para 48\)  
+
+---
+
+### [**X v. O/O Speaker of the House of People 2026 INSC 65 \- Judges Inquiry Act \- Writ Jurisdiction**](https://www.caseciter.com/content/files/2026/01/X-v.-O-O-Speaker-of-the-House-of-People---2026-INSC-65---Judges-Inquiry-Act---Writ-Jurisdiction.pdf)
+
+**Judges (Inquiry) Act, 1968 \- Section 3(2) Proviso 1 \-** In a case where notices of motion were given in both Houses on the same day, the fact that a notice is not admitted in one House will not necessitate constitution of a Joint Committee and the Speaker or the Chairman, as the case may be, can independently proceed to constitute a Committee- There is nothing in the Inquiry Act to suggest that rejection of a motion in one House would render the other House incompetent to proceed in accordance with law- It does not contemplate a scenario where a notice of motion is accepted in one House and rejected in the other. The proviso applies to only one specific situation, namely, where notices of motion given on the same day have been admitted by both Houses. It does not restrict or negate the individual authority of either House of Parliament. (Para 12-14) **Role of the Secretary General \-**Where no prescribed format exists, a notice containing allegations of impropriety against a Judge could not reasonably be treated as ineffective solely on account of perceived deficiencies in drafting or form. The role of the Secretary General was confined to placing the notice before the competent authority, namely, the office of the Chairman, without expressing any conclusion as to its admissibility. (Para 50\)
+
+**Constitution of India \- Article 124** \- The process of removal of a Judge is indeed a tedious one involving various stages \- Discussed (Para 1-6)
+
+**Constitution of India \- Article 226 \-** Writ jurisdiction is exercised to test the legality of an existing order, and not to grant relief on the hypothesis that another authority ought to have acted differently- The settled limits of writ jurisdiction do not permit the Court to confer relief in vacuum, divorced from a direct challenge to the order which is alleged to be the source of illegality. (Para 45\) If an order has been passed to the prejudice or detriment of a suitor and such suitor seeks to have the order declared invalid and quashed in writ proceedings, it is imperative that he lays the order to a challenge, makes specific averments and urges cogent legal grounds to demonstrate its invalidity to enable him claim relief based thereon. (Para 40\)
+
+**Constitution of India \- Article 32-** The extraordinary remedy under Article 32 is confined to enforcement of Fundamental Rights and does not extend to issuing advisory or corrective directions in relation to internal statutory mechanisms of the Parliament, where no present or inevitable infraction of any Fundamental Right is evinced. (Para 55\)
+
+**Interpretation of Statutes** \- To read the statute in isolation of the Constitution would be grossly incorrect. Any interpretation of a statute which has the effect of generating an interpretation fouling the Constitution should be eschewed. (Para 17.2-4) \-**Proviso**: A proviso cannot be read in a way which nullifies the provision to which it is a proviso , unless such an intention is manifest. (Para 12.4)
+
+**Disciplinary Proceedings** \- Every infraction of the rules governing discipline and control does not, by itself, vitiate disciplinary proceedings. A plea founded on infraction of procedure must necessarily be examined through the prism of prejudice, having regard to the nature of the rule alleged to have been infracted, namely, whether it is mandatory or merely directory. Such an enquiry presupposes the existence of infraction of a governing rule. (Para 34\)
+
+---
+
+### [**State of Haryana v. Krishan Kumar & Ors.; 2026 INSC 63 \- Drug Rules \- Inspectors Appointment**](https://www.caseciter.com/content/files/2026/01/State-of-Haryana-v.-Krishan-Kumar---Ors.--2026-INSC-63---Drug-Rules---Inspectors-Appointment.pdf)
+
+**Drug Rules, 1945** \-State made Rules cannot be construed so as to invalidate or prevail over the central Drug Rules (Para 44)- The rules framed by the State Government by adding experience in addition to the qualification prescribed by the Drugs Rules cannot be made applicable for their appointment as Inspectors. (Para 50\)
+
+**Legal Maxim** \- Expressio unius est exclusio alterius’ means the “express mention of one thing excludes others.”  \[**Context**: SC held that once the Centre has consciously and expressly occupied the field by placing the Drug Rules framed 55 under the D\&C Act before both Houses of the Parliament as provided under Section 38, any inconsistent exercise of power by the State, even under the proviso to Article 309 of the Constitution of India, stands impliedly excluded. \]
+
+---
+
+### [**Authority for Advance Rulings (Income Tax) v. Tiger Global International II/III/IV Holdings; 2026 INSC 60 \- Taxation \- GAAR**](https://www.caseciter.com/content/files/2026/01/Authority-for-Advance-Rulings--Income-Tax---v.-Tiger-Global-International-II-III-IV-Holdings--2026-INSC-60---Taxation---GAAR.pdf)
+
+**General Anti-Avoidance Rule-** The prescription of the cut-off date of investment under Rule 10U(1)(d) stands diluted by Rule 10U(2), if any tax benefit is obtained based on such arrangement. The duration of the arrangement is irrelevant. (Para 46\)
+
+**International Law \- Taxation \-** It is a fundamental rule of international taxation that every nation has a sovereign right to impose tax on the global income of its residents and on income that accrues or arises within its territorial limits. These twin rights are referred to as residence-based or source-based taxation \- **Tax Treaty \-** Treaty provisions are expressions of sovereign policy of more than one sovereign State, negotiated and entered into at a political/diplomatic level and having several explicit and/or subliminal and unarticulated considerations as their bases. A tax treaty must be seen in the context of aiding commercial relations between treaty partners and as being essentially a bargain between Contracting States as to the division of tax revenues between them in respect of income falling to be taxed in both jurisdictions. (Para 38-39)
+
+**Taxation \- Tax Planning \- Tax Evasion \-** Though it is permissible in law for an assessee to plan his transaction so as to avoid the levy of tax, the mechanism must be permissible and in conformity with the parameters contemplated under the provisions of the Act, rules, or notifications. Once the mechanism is found to be illegal or sham, it ceases to be “a permissible avoidance” and becomes “an impermissible avoidance” or “evasion” (Para 49\)
+
+**Legislation** \-Parliament is well within its right to bring in a law, either by amendment, substitution, or introduction so as to remove the basis of a judicial decision. (Para 27\)
+
+**Circulars** \- Circulars though binding on the Revenue at the time of their issuance, operate only within the legal regime in which they were issued and cannot override subsequent statutory amendments. (Para 27\)
+
+---
+
+### [**Tarun Gagat v. Rakesh Kumar \- Compassionate Appointment \- Delay \- Cause of Action**](https://www.caseciter.com/content/files/2026/01/Tarun-Gagat-v.-Rakesh-Kumar---Compassionate-Appointment---Delay---Cause-of-Action-.pdf)
+
+**Compassionate Appointment-** A candidate who seeks appointment on compassionate ground, do not have a right to claim a particular appointment. (Para 3\) \- Delay Mere filing of an appeal, submitting of memorials or representation, would not revive the dead cause of action or keep the alleged cause of action alive and kicking. (Para 11\)
+
+---
+
+### [**Roshan Lal v. State of Himachal Pradesh \- Second SLP After Dismissal Of Review**](https://www.caseciter.com/content/files/2026/01/Roshan-Lal-v.-State-of-Himachal-Pradesh---Second-SLP-After-Dismissal-Of-Review-.pdf)
+
+**Constitution of India \- Article 136 \- Special Leave Petition \-** SLP withdrawn without reserving right to challenge the same after dismissal of the review petition by High Court \-Another SLP challenging dismissal of review petition not maintainable.
+
+---
+
+### [**Viva Highways Ltd v. Madhya Pradesh Road Development Corporation Ltd \- S.29A Arbitration Act**](https://www.caseciter.com/content/files/2026/01/Viva-Highways-Ltd-v.-Madhya-Pradesh-Road-Development-Corporation-Ltd---S.29A-Arbitration-Act.pdf)
+
+**Arbitration and Conciliation Act 1996 \- Section 29A \-** Clarified [Mohan Lal Fatehpuria v.Bharat Textiles 2025 INSC 1409](https://www.caseciter.com/content/files/2025/12/Mohan-Lal-Fatehpuria-v.--Bharat-Textiles--2025-INSC-1409---S.29A-Arbitration-Act.pdf): The intention of the Court was not to rewrite the provisions of Sections 29A(4), 29A(5) and 29A(6) of the Act and compel substitution of the arbitrator in every case of extension of the arbitrator’s mandate.
+
+---
+
+### [**Riar Builders Pvt Ltd v. Union of India \-National Highways Act \- Compensation Of Land Owners**](https://www.caseciter.com/content/files/2026/01/Riar-Builders-Pvt-Ltd--v.-Union-of-India--National-Highways-Act---Compensation-Of-Land-Owners.pdf)
+
+**National Highways Act, 1956 \-** The remedy provided to an expropriated land owner/interested party, if such person is aggrieved by the rate of compensation determined by the competent Authority, is to invoke arbitration under Section 3G(5) read with provisions of the Arbitration and Conciliation Act \- Land owners, whose land is acquired under the 1956 Act, vis-à-vis the land owners whose lands are acquired now under the New Act, have been treated as separate classes, apparently without any intelligible differentia- While there seems to be a lot of legislative wisdom discernible from the mechanism encapsulated under the 1956 Act, to the effect that the acquisition under this Act must take place in a time-bound and expeditious manner so that the development of National Highways is not hampered or delayed. Though such a legislative policy is laudable, prima facie, it seems that this object can be kept intact while ensuring the land owners that they will be entitled to assessment of compensation for the acquired land in the same manner as is determined for the land owners whose lands are acquired under the Old Act or under the New Act, even when such acquisition is also for infrastructural development \- **Suggestion**: Union of India should revisit the legislative scheme and consider the desirability of bringing parity in the matter of providing a mechanism for the determination of the market value of acquired land with reference to Article 300-A of the Constitution of India. (Para 5-11)
+
+---
+
+### [**Municipal Council, Nandyal v. K. Jayaram \- Public Employment \- Regular and Contractual \- Distinction**](https://www.caseciter.com/content/files/2026/01/Municipal-Council--Nandyal-v.-K.-Jayaram---Public-Employment---Regular-and-Contractual---Distinction.pdf)
+
+**Public Employment \- Regular and Contractual \- Distinction \-** Employment under a State entity is a public asset and every citizen of the country has a right to apply for it. In a regular employment, directly made by the said State entity, there are safeguards to ensure that the system of employment/engagement is transparent and fulfills a minimum criteria and is open to all eligible persons and a mode/procedure is adopted for ultimately choosing the right person. When employees/workmen are taken through a contractor, it is the absolute discretion of the contractor as to whom and through which mode he would choose such persons to be sent to the principal- If the persons who are employed through a contractor, and have come to work, are given equal benefit and status as a regular employee, it would amount to giving premium and sanction to a process which is totally arbitrary as there is no mode prescribed in any contract as to how the contractor would employ or choose the persons who are to be sent, except for the basic qualification, i.e., knowledge in the field for which they are required. (Para 9\)
+
+**Quotes \-** Sometimes justice is required to be tempered with mercy as human factors cannot be totally lost sight of. (Para 11\)
+
+---
+
+### [**Meenakshi v. State of Haryana \-CrPC- Presence Of Accused For Hearing- Suspension Of Sentence**](https://www.caseciter.com/content/files/2026/01/Meenakshi-v.-State-of-Haryana---CrPC--Presence-Of-Accused-For-Hearing--Suspension-Of-Sentence.pdf)
+
+**Code of Criminal Procedure 1973 \- Section 374, 397, 389 \-** directing the accused to be present before the Appellate Court or the Revisional Court would not be warranted particularly after an order for suspension of sentence has been passed and bail has been granted- to call upon the accused to be present on every date of hearing before the Revisional Court or the Appellate Court would be burdensome to such accused and same is not warranted at all and it would serve no purpose. In the event of appeal or revision being dismissed the consequences would automatically follow and the jurisdictional magistrate would be fully empowered to secure the presence of such accused in accordance with the provisions of the Act. (Para 6-7)
+
+---
+
+### [**Keshaw Mahto v. State of Bihar \- SC-ST Act \- Element Of Humiliation**](https://www.caseciter.com/content/files/2026/01/Keshaw-Mahto-v.-State-of-Bihar----SC-ST-Act---Element-Of-Humiliation-.pdf)
+
+**Scheduled Caste and Scheduled Tribe (Prevention of Atrocities) Act, 1989: Sections 3(1)(r), 3(1)(s) \-** Even mere knowledge of the fact that the complainant is a member of a Scheduled Caste or a Scheduled Tribe is not sufficient to attract Section 3(1)(r) \- Merely abusing a member of a Scheduled Caste or a Scheduled Tribe would not be enough- Saying caste name would also not constitute an offence-To constitute an offence under Section 3(1)(s) it would be necessary that the accused abuses a member of a Scheduled Caste or a Scheduled Tribe “by the caste name” in any place within public view. Thus, the allegations must reveal that abuses were laced with caste name, or the caste name had been hurled as an abuse- The element of humiliation is present in Section 3(1)(s) as well. It has to be gathered from the intentional insult towards the caste, and the content. The content under Section 3(1)(s) are the abuses hurled at a person belonging to a Scheduled Caste or a Scheduled Tribe. However, the intent with which the abuses were hurled must be found to be denigrating towards the caste, resulting into a feeling of caste-based humiliation. (Para 12-18)
+
+---
+
+### [**Alagu v. State of Tamil Nadu \-Preventive Detention \- Grounds**](https://www.caseciter.com/content/files/2026/01/Alagu-v.-State-of-Tamil-Nadu--Preventive-Detention---Grounds-.pdf)
+
+**Preventive Detention \- Tamil Nadu Prevention of Dangerous Activities of Bootleggers, Drug Offenders, Goondas, Immoral Traffic Offenders and Slum Grabbers Act, 1982 \-** Grant of bail to some other person in some other case cannot be a ground to believe that the detenue, who is involved in some other case, is likely to be released on bail. \[**Context**: While ordering release of a detenue, SC observed: the bail prayer of the detenue had already been rejected by the Court of Session and there was no fresh bail application filed by the detenue. Further, there is nothing on record to indicate that co-accused of the case in which the appellant was under judicial custody was admitted to bail on the date the detention order was passed. Detaining authority though, in the Grounds of detention referred to some other person being admitted to bail in some other case, did not disclose the facts of that case to demonstrate that it was so similar that a reasonable satisfaction could be drawn that detenue is likely to benefit from it and be released on bail.
+
+### 
+
 
 
 
