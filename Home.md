@@ -1,3 +1,17 @@
+[Kalyani Transco vs Bhushan Power and Steel Limited 2025 INSC 1164 -S.62 IBC- Resolution Plan](https://www.caseciter.com/content/files/2025/09/Kalyani-Transco-vs-Bhushan-Power-and-Steel-Limited--2025-INSC-1164--S.62-IBC--Resolution-Plan.pdf)
+
+Arbitration and Conciliation Act 1996 -Section 49 - A foreign award would not be automatically enforceable in India. For it to be enforceable in India, the court is required to be satisfied that such an award is enforceable under Part-II Chapter-I of the Arbitration Act. (Para 176)
+
+[HLV Limited vs PBSAMP Projects Pvt. Ltd 2025 INSC 1148 - S.31(7) Arbitration Act - Award Of Interest](https://www.caseciter.com/content/files/2025/09/HLV-Limited-vs-PBSAMP-Projects-Pvt.-Ltd-2025-INSC-1148---S.31-7--Arbitration-Act---Award-Of-Interest.pdf)
+
+Arbitration and Conciliation Act, 1996 - Section 31(7) - Once parties agree on the interest regime, the arbitrator’s role is confined to enforcing it and the courts would not rewrite or enlarge the award by introducing further interest at the execution stage (Para 30)- The discretion to grant interest would be available to the arbitral tribunal under Section 31(7)(a) only when there is no agreement to the contrary between the parties. When the parties agree with regard to any of the aspects covered under the said clause , the arbitral tribunal would cease to have any discretion with regard to the aspects mentioned in the said provision. Only in the absence of such an agreement, the arbitral tribunal would have the discretion to exercise its powers under the said clause.  (Para 25.3)
+
+[Tricolor Hotels Limited v. Dinesh Jain 2025 INSC 1132 - S.15(2) Arbitration Act - Delay Condonation](https://www.caseciter.com/content/files/2025/09/Tricolor-Hotels-Limited-v.-Dinesh-Jain--2025-INSC-1132---S.15-2--Arbitration-Act---Delay-Condonation.pdf)
+
+Arbitration and Conciliation Act, 1996 - Section 15(2) - High Court refused to condone the delay in filing proceedings under Section 15(2) - Dismissing SLP, SC observed: High Court has considered the entire matter and was thereafter satisfied that the petitioner had failed to make out any sufficient cause for condoning the delay in filing the petition under Section 15(2) of the Act of 1996. The view as taken cannot be said to be perverse or resulting in manifest injustice for this Court to intervene in exercise of jurisdiction under Article 136 of the Constitution of India. No special circumstances are shown to exist nor do the proceedings raise any issue of sufficient gravity for this Court to undertake a review of the decision appealed against. (Para 6)
+
+
+
 [Airport Authority of India v. Sham Krishna B 2026 INSC 69 - Public Employment - Reservation](https://www.caseciter.com/content/files/2026/01/Airport-Authority-of-India--v.-Sham-Krishna-B--2026-INSC-69---Public-Employment---Reservation.pdf)
 Public Employment - Reservation -Migration of reserved category candidates who have not availed any concession or relaxation - A candidate belonging to reserve category who has scored higher marks than the cut off marks for the General Category candidates has to be treated as having qualified against an open unreserved vacant post. (Para 32) 
 
